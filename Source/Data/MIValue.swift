@@ -358,6 +358,23 @@ public struct MIValue
                 return result
         }
 
+        public func toNumber() -> NSNumber? {
+                let result: NSNumber?
+                switch self.value {
+                case .booleanValue(let v):
+                        result = NSNumber(value: v)
+                case .signedIntValue(let v):
+                        result = NSNumber(value: v)
+                case .unsignedIntValue(let v):
+                        result = NSNumber(value: v)
+                case .floatValue(let v):
+                        result = NSNumber(value: v)
+                case .nilValue, .stringValue(_), .arrayValue(_), .dictionaryValue(_):
+                        result = nil
+                }
+                return result
+        }
+
         public func toString() -> String {
                 var result: String
                 switch self.value {
