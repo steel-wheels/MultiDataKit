@@ -10,16 +10,20 @@ import Darwin
 
 public enum MIErrorCode {
         case unknownError
-        case badFile
-        case iinvalidParameter
+        case allocationError
+        case fileError
+        case invalidParameter
+        case processError
         case noTTY
 
         public var code: Int32 {
                 let result: Int32
                 switch self {
                 case .unknownError:             result = -1
-                case .badFile:                  result = EBADF
-                case .iinvalidParameter:        result = EINVAL
+                case .allocationError:          result = EFAULT
+                case .fileError:                result = EBADF
+                case .invalidParameter:         result = EINVAL
+                case .processError:             result = ESRCH
                 case .noTTY:                    result = ENOTTY
                 }
                 return result
@@ -29,8 +33,10 @@ public enum MIErrorCode {
                 let result: String
                 switch self {
                 case .unknownError:             result = "unknown error"
-                case .badFile:                  result = "bad file"
-                case .iinvalidParameter:        result = "invalid param"
+                case .allocationError:          result = "allocation failure"
+                case .fileError:                result = "bad file"
+                case .invalidParameter:         result = "invalid param"
+                case .processError:             result = "no such process"
                 case .noTTY:                    result = "no TTY"
                 }
                 return result
@@ -40,9 +46,11 @@ public enum MIErrorCode {
                 let result: MIErrorCode?
                 switch val {
                 case 0:         result = nil
-                case EBADF:     result = .badFile
-                case EINVAL:    result = .iinvalidParameter
+                case EFAULT:    result = .allocationError
+                case EBADF:     result = .fileError
+                case EINVAL:    result = .invalidParameter
                 case ENOTTY:    result = .noTTY
+                case ESRCH:     result = .processError
                 default:        result = .unknownError
                 }
                 return result

@@ -45,6 +45,8 @@
 		0585E5B92F2D5A180064D9A1 /* MIFileHandle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0585E5B72F2D5A180064D9A1 /* MIFileHandle.swift */; };
 		059217532F1C436E00161EFA /* MIEscapeCode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 059217522F1C436E00161EFA /* MIEscapeCode.swift */; };
 		059217542F1C436E00161EFA /* MIEscapeCode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 059217522F1C436E00161EFA /* MIEscapeCode.swift */; };
+		059FC18330B1F2A4009B90E3 /* MIAsciiCode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 059FC18230B1F2A4009B90E3 /* MIAsciiCode.swift */; };
+		059FC18430B1F2A4009B90E3 /* MIAsciiCode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 059FC18230B1F2A4009B90E3 /* MIAsciiCode.swift */; };
 		05A3FFEE2F0BA2F300BE3836 /* MIObserverDictionary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05A3FFED2F0BA2F300BE3836 /* MIObserverDictionary.swift */; };
 		05A3FFEF2F0BA2F400BE3836 /* MIObserverDictionary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05A3FFED2F0BA2F300BE3836 /* MIObserverDictionary.swift */; };
 		05C482392FA637BF00FA25D7 /* MIThread.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05C482382FA637BF00FA25D7 /* MIThread.swift */; };
@@ -110,6 +112,7 @@
 		057D53212F6EE4E900ED1DCB /* MIProcess.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MIProcess.swift; sourceTree = "<group>"; };
 		0585E5B72F2D5A180064D9A1 /* MIFileHandle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MIFileHandle.swift; sourceTree = "<group>"; };
 		059217522F1C436E00161EFA /* MIEscapeCode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MIEscapeCode.swift; sourceTree = "<group>"; };
+		059FC18230B1F2A4009B90E3 /* MIAsciiCode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MIAsciiCode.swift; sourceTree = "<group>"; };
 		05A3FFED2F0BA2F300BE3836 /* MIObserverDictionary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MIObserverDictionary.swift; sourceTree = "<group>"; };
 		05BE2E6A2CE095110081DA89 /* MultiDataKit.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = MultiDataKit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		05C482382FA637BF00FA25D7 /* MIThread.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MIThread.swift; sourceTree = "<group>"; };
@@ -229,6 +232,7 @@
 			children = (
 				057223802D8F6A5A00DFD98C /* MIAttributedString.swift */,
 				0543D3722CE0985B00B492FE /* MICharacter.swift */,
+				059FC18230B1F2A4009B90E3 /* MIAsciiCode.swift */,
 				0543D3732CE0985B00B492FE /* MIError.swift */,
 				05CE7E6D2FBCB4E60017B11E /* MIErrorCode.swift */,
 				059217522F1C436E00161EFA /* MIEscapeCode.swift */,
@@ -540,6 +544,7 @@
 				0543D37E2CE0985B00B492FE /* MICharacter.swift in Sources */,
 				059217542F1C436E00161EFA /* MIEscapeCode.swift in Sources */,
 				0543D37F2CE0985B00B492FE /* MIText.swift in Sources */,
+				059FC18330B1F2A4009B90E3 /* MIAsciiCode.swift in Sources */,
 				05E7F3E92F2F60710079A2DE /* MITextColor.swift in Sources */,
 				0543D3802CE0985B00B492FE /* MIValue.swift in Sources */,
 				05595C902EA30E060048C8F5 /* MIURL.swift in Sources */,
@@ -570,6 +575,7 @@
 				0543D3792CE0985B00B492FE /* MICharacter.swift in Sources */,
 				059217532F1C436E00161EFA /* MIEscapeCode.swift in Sources */,
 				0543D37A2CE0985B00B492FE /* MIText.swift in Sources */,
+				059FC18430B1F2A4009B90E3 /* MIAsciiCode.swift in Sources */,
 				05E7F3E82F2F60710079A2DE /* MITextColor.swift in Sources */,
 				0543D37B2CE0985B00B492FE /* MIValue.swift in Sources */,
 				05595C912EA30E060048C8F5 /* MIURL.swift in Sources */,
@@ -649,7 +655,7 @@
 				ENABLE_HARDENED_RUNTIME = YES;
 				FRAMEWORK_SEARCH_PATHS = "$(HOME)/Library/Frameworks";
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/MultiDataKit.bundle/Contents/Frameworks/";
-				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MACOSX_DEPLOYMENT_TARGET = 26.6;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
 			};
@@ -663,7 +669,7 @@
 				ENABLE_HARDENED_RUNTIME = YES;
 				FRAMEWORK_SEARCH_PATHS = "$(HOME)/Library/Frameworks";
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/MultiDataKit.bundle/Contents/Frameworks/";
-				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MACOSX_DEPLOYMENT_TARGET = 26.6;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
 			};
@@ -688,7 +694,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				INSTALL_PATH = "$(HOME)/local/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.6;
 				LD_MAP_FILE_PATH = "$(TARGET_TEMP_DIR)/$(PRODUCT_NAME)_iOS-LinkMap-$(CURRENT_VARIANT)-$(CURRENT_ARCH).txt";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -733,7 +739,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				INSTALL_PATH = "$(HOME)/local/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.6;
 				LD_MAP_FILE_PATH = "$(TARGET_TEMP_DIR)/$(PRODUCT_NAME)_iOS-LinkMap-$(CURRENT_VARIANT)-$(CURRENT_ARCH).txt";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -815,7 +821,7 @@
 					"@executable_path/../Frameworks",
 					"@loader_path/Frameworks",
 				);
-				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MACOSX_DEPLOYMENT_TARGET = 26.6;
 				MARKETING_VERSION = 1.0;
 				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
 				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
@@ -858,7 +864,7 @@
 					"@executable_path/../Frameworks",
 					"@loader_path/Frameworks",
 				);
-				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MACOSX_DEPLOYMENT_TARGET = 26.6;
 				MARKETING_VERSION = 1.0;
 				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
 				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";

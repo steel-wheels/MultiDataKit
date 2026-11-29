@@ -16,7 +16,7 @@ public func testEnvVariable() -> Bool
         let envvar = MIEnvVariables(parent: nil)
 
         let path = URL(filePath: "/bin")
-        envvar.set(urlValue: path, for: MIEnvVariables.pathVariable)
+        envvar.searchPaths = [path]
 
         if let lscmd = FileManager.default.searchExecutableFile(name: "ls", in: envvar) {
                 NSLog("ls command: \(lscmd.path)")
