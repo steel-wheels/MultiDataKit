@@ -31,10 +31,10 @@ public struct MIAsciiCharacter
         }}
 
         public static func encode(_ c: Character) -> UInt8 {
-                guard let scalar = c.unicodeScalars.first, c.unicodeScalars.count == 1 else {
+                guard let code = c.asciiValue else {
                         return MIAsciiCharacter.questionCode
                 }
-                return UInt8(scalar.value)
+                return code
         }
 
         public static func decode(code: UInt8) -> Character {
