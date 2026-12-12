@@ -9,9 +9,12 @@ import Foundation
 
 public struct MIAsciiCharacter
 {
-        public static let       nullCode:       UInt8         = 0x00
-        public static let       spaceCode:      UInt8         = 0x40
-        public static let       questionCode:   UInt8         = 0x3f
+        public static let       MinAsciiCode:   UInt8   = 0
+        public static let       MaxAsciiCode:   UInt8   = 127
+
+        public static let       nullCode:       UInt8   = 0x00
+        public static let       spaceCode:      UInt8   = 0x20
+        public static let       questionCode:   UInt8   = 0x3f
 
         public var asciiCode: UInt8
 
@@ -24,7 +27,7 @@ public struct MIAsciiCharacter
         }
 
         public var character: Character { get {
-                return MIAsciiCharacter.decode(code: Int(asciiCode))
+                return MIAsciiCharacter.decode(code: asciiCode)
         }}
 
         public static func encode(_ c: Character) -> UInt8 {
@@ -34,8 +37,8 @@ public struct MIAsciiCharacter
                 return UInt8(scalar.value)
         }
 
-        public static func decode(code: Int) -> Character {
-                if let scalar = UnicodeScalar(code) {
+        public static func decode(code: UInt8) -> Character {
+                if let scalar = UnicodeScalar(Int(code)) {
                         return Character(scalar)
                 } else {
                         return "?"
