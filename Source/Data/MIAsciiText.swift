@@ -124,8 +124,12 @@ public class MIAsciiText
                 }
         }
 
-        public func put(row: Int, column: Int, character c: MIAsciiCharacter) {
+        public func put(row: Int, column: Int, asciiCharacter c: MIAsciiCharacter) {
                 mLines[row].put(column: column, character: c)
+        }
+
+        public func put(row: Int, column: Int, character c: Character) {
+                mLines[row].put(column: column, character: MIAsciiCharacter(character: c))
         }
 
         public func get(row: Int, column: Int) -> MIAsciiCharacter {
