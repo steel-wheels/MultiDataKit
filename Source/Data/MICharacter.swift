@@ -35,6 +35,10 @@ public extension Character
                 return self.isLetter || (self == "_") || self.isNumber
         }}
 
+        var isSpace: Bool { get {
+                return (self == " ") || (self == "\t")
+        }}
+
         var isNewline: Bool { get {
                 let result: Bool
                 switch self {

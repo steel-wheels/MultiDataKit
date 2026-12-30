@@ -55,6 +55,8 @@
 		05CE7E6F2FBCB4E60017B11E /* MIErrorCode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05CE7E6D2FBCB4E60017B11E /* MIErrorCode.swift */; };
 		05E7F3E82F2F60710079A2DE /* MITextColor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05E7F3E72F2F60710079A2DE /* MITextColor.swift */; };
 		05E7F3E92F2F60710079A2DE /* MITextColor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05E7F3E72F2F60710079A2DE /* MITextColor.swift */; };
+		05F8477130E1508B00B4C729 /* MIArray.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05F8477030E1508B00B4C729 /* MIArray.swift */; };
+		05F8477230E1508B00B4C729 /* MIArray.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05F8477030E1508B00B4C729 /* MIArray.swift */; };
 		05FB5E2E2FB98205002B4F69 /* MIPseudoTerminal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05FB5E2D2FB98205002B4F69 /* MIPseudoTerminal.swift */; };
 		05FB5E2F2FB98205002B4F69 /* MIPseudoTerminal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05FB5E2D2FB98205002B4F69 /* MIPseudoTerminal.swift */; };
 /* End PBXBuildFile section */
@@ -118,6 +120,7 @@
 		05C482382FA637BF00FA25D7 /* MIThread.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MIThread.swift; sourceTree = "<group>"; };
 		05CE7E6D2FBCB4E60017B11E /* MIErrorCode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MIErrorCode.swift; sourceTree = "<group>"; };
 		05E7F3E72F2F60710079A2DE /* MITextColor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MITextColor.swift; sourceTree = "<group>"; };
+		05F8477030E1508B00B4C729 /* MIArray.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MIArray.swift; sourceTree = "<group>"; };
 		05FB5E2D2FB98205002B4F69 /* MIPseudoTerminal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MIPseudoTerminal.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -232,6 +235,7 @@
 			children = (
 				057223802D8F6A5A00DFD98C /* MIAttributedString.swift */,
 				0515506130D5F71C008C6739 /* MIAsciiCharacter.swift */,
+				05F8477030E1508B00B4C729 /* MIArray.swift */,
 				0543D3722CE0985B00B492FE /* MICharacter.swift */,
 				0543D3732CE0985B00B492FE /* MIError.swift */,
 				05CE7E6D2FBCB4E60017B11E /* MIErrorCode.swift */,
@@ -542,6 +546,7 @@
 				05C482392FA637BF00FA25D7 /* MIThread.swift in Sources */,
 				05A3FFEF2F0BA2F400BE3836 /* MIObserverDictionary.swift in Sources */,
 				0543D37E2CE0985B00B492FE /* MICharacter.swift in Sources */,
+				05F8477230E1508B00B4C729 /* MIArray.swift in Sources */,
 				059217542F1C436E00161EFA /* MIEscapeCode.swift in Sources */,
 				0543D37F2CE0985B00B492FE /* MIText.swift in Sources */,
 				0515506330D5F71C008C6739 /* MIAsciiCharacter.swift in Sources */,
@@ -573,6 +578,7 @@
 				05C4823A2FA637BF00FA25D7 /* MIThread.swift in Sources */,
 				0543D3782CE0985B00B492FE /* MIStringStream.swift in Sources */,
 				0543D3792CE0985B00B492FE /* MICharacter.swift in Sources */,
+				05F8477130E1508B00B4C729 /* MIArray.swift in Sources */,
 				059217532F1C436E00161EFA /* MIEscapeCode.swift in Sources */,
 				0543D37A2CE0985B00B492FE /* MIText.swift in Sources */,
 				0515506230D5F71C008C6739 /* MIAsciiCharacter.swift in Sources */,
